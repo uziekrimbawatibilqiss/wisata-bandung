@@ -1,17 +1,34 @@
-# wisatabandung
+# Wisata Bandung
 
-A new Flutter project.
+Aplikasi Wisata Bandung merupakan aplikasi berbasis Flutter yang menampilkan informasi dan gambar tempat wisata di Bandung.
 
-## Getting Started
+## Fitur Aplikasi
 
-This project is a starting point for a Flutter application.
+- Menampilkan halaman utama wisata.
+- Menampilkan detail informasi wisata.
+- Menampilkan gambar tempat wisata.
+- Menyajikan tampilan aplikasi menggunakan berbagai widget Flutter.
 
-A few resources to get you started if this is your first Flutter project:
+## Teknologi yang Digunakan
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Visual Studio Code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tampilan Aplikasi
+
+### Latihan 1
+
+![Latihan 1](Screenshots/Latihan%201.png)
+
+### Latihan 2
+
+![Latihan 2](Screenshots/Latihan%202.png)
+
+## Cara Menjalankan Aplikasi
+
+1. Clone repository ini.
+2. Buka folder project.
+3. Jalankan perintah `flutter pub get`.
+4. Jalankan aplikasi dengan perintah `flutter run`.
+
